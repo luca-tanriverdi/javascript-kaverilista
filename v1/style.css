@@ -1,0 +1,11 @@
+#versio2 {
+    display: none;
+}
+
+#versio2:target {
+    display: block;
+}
+
+body:has(#versio2:target) #versio1 {
+    display: none;
+}

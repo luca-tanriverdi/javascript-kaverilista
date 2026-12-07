@@ -3,14 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kaverilista</title>
+    <title>Kaverilista versio 1</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Kaverilista</h1>
-    <p>Ohjelma kysyy 10 nimeä ja tulostaa ne listaan</p>
 
-    <button onclick="myFunction()">Aloita</button>
-    <div id="demo"></div>
+    <nav>
+        <ul>
+            <li><a href="#versio1">Versio 1</a></li>
+            <li><a href="#versio2">Versio 2</a></li>
+        </ul>
+    </nav>
+
+    <section id="versio1">
+        <h1>Kaverilista versio 1</h1>
+        <p>Ohjelma kysyy 10 nimeä ja tulostaa ne listaan</p>
+
+        <button onclick="Aloita()">Aloita</button>
+    </section>
+
+    <section id="versio2">
+        <h1>Kaverilista versio 2</h1>
+        <input type="text" id="nimiInput" placeholder="Kaverin nimi">
+    </section>
 
     <script src="main.js"></script>
 
