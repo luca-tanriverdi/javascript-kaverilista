@@ -61,3 +61,9 @@ document.getElementById("järjestä-nimi").addEventListener("click", () => {
   kaverilistaV2.sort((a, b) => a.localeCompare(b, "fi"));
   paivitaKaverilista2();
 });
+
+document.querySelectorAll("button").forEach((painike) => {
+  painike.addEventListener("click", () => {
+    nimiInput.value = "";
+  });
+});
