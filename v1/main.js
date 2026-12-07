@@ -1,23 +1,24 @@
-function funktio() {
-  const nimi = [];
+function Aloita() {
+  const kaverit = [];
 
-  for (let i = 0; i < 10; i++) {
-    const name = prompt("Anna kaverin nimi:");
+  while (kaverit.length < 10) {
+    const nimi = prompt("Anna kaverin nimi:");
 
-    if (name === null) {
+    if (nimi === null) {
       break;
     }
 
-    const lista = name.trim();
-    if (lista !== "") {
-      nimi.push(lista);
+    if (nimi !== "") {
+      kaverit.push(nimi);
     }
   }
 
-  const demo = document.getElementById("demo");
-  demo.innerHTML = "";
+  const lista = document.getElementById("kaverilista");
+  lista.replaceChildren();
 
-  nimi.forEach((kaveri, index) => {
-    demo.innerHTML += `${index + 1}. ${kaveri}<br>`;
+  kaverit.forEach((kaveri) => {
+    const kohta = document.createElement("li");
+    kohta.textContent = kaveri;
+    lista.appendChild(kohta);
   });
 }
